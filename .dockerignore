@@ -1,0 +1,41 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+LICENSE
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+ignore/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Go
+backend/go.sum
+backend/vendor/
+backend/*.exe
+
+# Docker (root-level)
+docker-compose.override.yml
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
